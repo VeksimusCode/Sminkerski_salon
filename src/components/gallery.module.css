@@ -1,0 +1,21 @@
+.grid { display: grid; grid-template-columns: 1.19fr 1fr 1fr; gap: 2.25rem 1rem; align-items: start; }
+.frame:nth-child(3n + 2) { margin-top: 3.5rem; }
+.frame:nth-child(3n + 3) { margin-top: 1.4rem; }
+.frame button { width: 100%; aspect-ratio: 4/5; border: 0; padding: 0; position: relative; overflow: hidden; background: var(--sand); display: block; }
+.frame:nth-child(3n + 2) button { aspect-ratio: 1 / 1.13; }
+.frame:nth-child(3n + 3) button { aspect-ratio: 1 / 1.23; }
+.frame img { object-fit: cover; transition: transform .24s ease; }
+.frame button:hover img { transform: scale(1.025); }
+.frame figcaption { font-size: .88rem; color: var(--muted); font-weight: 720; margin-top: .63rem; }
+.plus { position: absolute; right: .7rem; bottom: .7rem; color: var(--espresso); background: var(--ivory); display: grid; place-items: center; width: 32px; height: 32px; font-size: 1.2rem; }
+.modal { width: min(94vw, 500px); padding: 0; border: 0; }
+.modalBody { position: relative; }
+.modal img { width: 100%; max-height: 72dvh; object-fit: contain; background: var(--sand); }
+.close { position: absolute; top: .65rem; right: .65rem; background: var(--ivory); }
+.modalControls { display: flex; justify-content: space-between; align-items: center; gap: .35rem; text-align: center; padding: .5rem; }
+@media(max-width: 650px) {
+  .grid { grid-template-columns: 1fr 1fr; gap: 1.15rem .65rem; }
+  .frame:nth-child(n) { margin-top: 0; }
+  .frame:nth-child(n) button { aspect-ratio: 4/5; }
+  .frame figcaption { font-size: .79rem; }
+}
