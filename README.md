@@ -64,7 +64,7 @@ Poruke se pripremaju pri upisu, a spoljni poziv se izvodi posle završetka trans
 ## Vercel, posle odobrenja za objavu
 
 1. Uvezite repozitorijum kao **Next.js** projekat. Podesite Node.js 24 i **Build Command** `npm run build`. Region izvršavanja je Frankfurt (`fra1`) u `vercel.json`. Uskladite ga sa regionom odabranog Supabase projekta.
-2. U Vercel okruženje dodajte `DATABASE_URL`, `SESSION_SECRET` i `SITE_URL` sa konačnom HTTPS adresom. Za portfolio je dovoljna dodeljena `.vercel.app` adresa. Opcione vrednosti iz primera dodajte kada želite privatni nalog i kontakt kanale. Za odvojeni testni deployment koristite zasebnu bazu i tajne.
+2. U Vercel okruženje dodajte `DATABASE_URL`, `SESSION_SECRET` i `SITE_URL` sa konačnom HTTPS adresom. Ako Supabase integracija već postavlja `POSTGRES_URL`, aplikacija može da koristi tu vezu kada je `DATABASE_URL` prazna. Za portfolio je dovoljna dodeljena `.vercel.app` adresa. Opcione vrednosti iz primera dodajte kada želite privatni nalog i kontakt kanale. Za odvojeni testni deployment koristite zasebnu bazu i tajne.
 3. Posle autorizovane objave proverite ponudu, jedan probni upis, panel u istoj sesiji i anonimnom prozoru, kao i preusmerenje privatnog panela. Za SEO proverite `/sitemap.xml` i Open Graph sliku.
 
 Planovi provereni 7. decembra 2026.
